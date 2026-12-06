@@ -1,0 +1,1 @@
+bomberman,arcade,fan-remake,browser-game,retro,1995,shareware,maze
