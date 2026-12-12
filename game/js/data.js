@@ -9,7 +9,7 @@ const DATA = {
     'Bombs':     { desc: 'Gives you one extra bomb.' },
     'Flames':    { desc: 'Gives you bombs with longer flames.' },
     'Time Bomb': { desc: 'Your bomb explodes when you release fire button.' },
-    'Life':      { desc: 'Extra life (fan game addition, mirrors typical grid-bomber bonus).' },
+    'Life':      { desc: 'Gives you an extra life.' },
   },
   // readme: five worlds, 20 levels + one big boss each (we ship 3 stages + boss per world)
   worlds: [
