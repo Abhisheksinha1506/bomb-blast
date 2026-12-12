@@ -1,6 +1,5 @@
-# Known Issues — Bomb Blast
+# Known Issues — Crate and Fuse
 
-- 3 stages + boss per world vs documented 20 levels + boss.
 - Battle mode supports 2 local players; readme says 1-5.
 - No kickable bombs/flamethrower/grenade (v1.0 wishlist).
 - No shop, team mode, highscore persistence, or replay.

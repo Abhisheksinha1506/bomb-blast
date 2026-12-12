@@ -1,15 +1,15 @@
 # Game Design
 
-## Documented design (readme.doc)
+## design (readme)
 
-Bomberman-like arena combat: players share a grid, place
+grid-bomber arena combat: players share a grid, place
 bombs that explode into cross-shaped flames, break blocks
 for bonuses, and kill monsters (normal) or each other
 (battle). Five themed worlds escalate through 20 levels to a
 boss. Speed, bomb count, flame length, and protection
 bonuses create the power curve.
 
-## Remake systems
+## systems
 
 - **Grid**: 15×13 cells; border walls + even-coordinate
   pillars (indestructible) + ~50% destructible blocks;
@@ -21,7 +21,7 @@ bonuses create the power curve.
 - **Flames**: 0.55 s lifetime; damage players (shield
   absorbs one hit, ghost ignores, spawn protection 1.5 s)
   and monsters (1 HP per flame tick).
-- **Bonuses**: Speed Up +15% (cap ×1.8), Super Man = push
+- **Bonuses**: Speed Up +15% (cap ×1.8), Iron Skin = push
   blocks, Shield, Ghost (phase through blocks, fire to
   re-solidify), Bombs +1 (cap 8), Flames +1 (cap 6),
   Time Bomb arms next bomb, Life +1 (cap 5, normal only).
@@ -33,9 +33,3 @@ bonuses create the power curve.
   2 local players, no monsters, last standing wins.
 - **Presentation**: top-down canvas, world palettes,
   HUD (score/lives/monsters/stats), toast messages.
-
-## Invented choices
-
-All level layouts, monster stats/AI, bonus drop rates,
-scoring, and the 3+boss stage structure are original; only
-the readme's documented rules are preserved.

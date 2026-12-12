@@ -1,58 +1,17 @@
-# Bomb Blast
+# Crate and Fuse
 
 ![Concept art: A little bomber sprints from a cross-shaped blast tearing through crates as a brute stomps closer.](docs/concept-art.svg)
 
-A fan-made browser tribute to **Bomb Blast**, the
-Bomberman-style shareware game by **Software of Sweden**
-released as **v0.5 Beta** between 1995 and 1997. This project
-is an original work built from the mechanics documented in
-the game's own `readme.doc`; it contains no original code or
-assets and is not affiliated with Software of Sweden or its
-successors.
+Drop bombs, chain blasts, collect eight bonuses and clear five worlds of grid-based monster mazes.
 
-## Overview
+> Unofficial, non-commercial fan project inspired by an older game. It is not affiliated with or endorsed by that game's creators or rights holders.
 
-The supplied archive contains auto-generated documentation of
-the original DOS-era release plus two surviving original
-files: `readme.doc` — a feature-rich design note — and
-`old-games.nfo`, an ASCII scene-style info file. The
-executable (`Bomb.exe`), its `BOMB.SOS` data file, and the
-installer are referenced by the docs but not present, so the
-game itself was never run; every mechanic below comes from
-the readme's own description.
-
-What the readme documents:
-
-- A Bomberman-style arena game for **1 to 5 players**, in
-  either **normal mode** (one player versus monsters) or
-  **battle mode** (players fight each other on randomized
-  levels).
-- Core loop: **lay out bombs and try to kill your opponents**,
-  picking up bonuses while dodging monsters, enemy bombs,
-  and mines.
-- **Eight bonus types**: Speed Up, Super Man (push blocks),
-  Shield (survive one hit), Ghost (intangible, press fire to
-  reappear), extra Bombs, longer Flames, Time Bomb, plus the
-  hazards of monsters and mines.
-- **Five worlds** — Forest, Snow, Water, Desert, Volcano —
-  each with 20 levels and one big boss.
-- A v1.0 wishlist that reveals the design direction: new
-  levels, a shop, team mode, end-of-level bosses, more world
-  types, four or more speed-ups, kickable bombs, a
-  flamethrower, a hand grenade, better monster AI, highscore,
-  and record/replay rounds.
-- Requirements: 486dx66, VGA, 1 MB RAM — a genuine
-  mid-90s shareware production.
-
-This remake implements the documented core in the browser:
-bomb-laying, cross-shaped flames, destructible blocks,
-bonus hunting, monster AI, all five worlds with boss
-stages, and a two-player local battle mode.
+**Play it:** https://crate-and-fuse.vercel.app
 
 ## Features
 
 - **Faithful bonus set** — all eight readme bonuses:
-  Speed Up (+15% speed), Super Man (push blocks), Shield
+  Speed Up (+15% speed), Iron Skin (push blocks), Shield
   (absorbs one hit), Ghost (walk through destructible
   blocks, untouchable, fire to re-solidify), Bombs (+1
   concurrent bomb), Flames (+1 blast radius), Time Bomb
@@ -125,7 +84,7 @@ periodic pillars, and roughly half the interior as
 destructible blocks. Stages 1–3 field 3–10 monsters of
 escalating mix; stage 4 is the boss. Destroyed blocks drop
 bonuses at roughly a 28% rate, feeding the classic
-Bomberman power curve: more bombs, longer flames, more
+grid-bomber power curve: more bombs, longer flames, more
 speed, block-pushing, shielding, and ghosting. The HUD shows
 score, lives, remaining monsters, and your current
 bomb/flame/speed stats.
@@ -154,49 +113,12 @@ BUILD_COMMANDS.txt  Lint/smoke commands used by the build gate
 
 ## Roadmap / known issues
 
-See `docs/KNOWN_ISSUES.md` and `TODO.md`. Highlights: the
-readme documents 20 levels per world plus a boss — this
-build ships 3 stages plus a boss per world; battle mode is
-two local players rather than the documented 1–5; the v1.0
-wishlist items (kickable bombs, flamethrower, grenade, shop,
-team mode, highscore, replays) are not implemented; monster
-AI is simple chase behavior; and there is no audio.
-
-## Background / history
-
-Bomb Blast was Software of Sweden's second PC production —
-a Swedish shareware studio's Bomberman-like arena game
-dating to 1995–97. The v0.5 beta readme pitches the
-finished v1.0: five themed worlds of twenty levels each with
-bosses, a shop, team play, kickable bombs, a flamethrower,
-a hand grenade, improved monster AI, high scores, and
-game-round recording. It required only a 486dx66 with VGA
-and 1 MB of RAM, with optional AdLib/SoundBlaster audio.
-The shareware scene distributed it through .nfo files like
-the `old-games.nfo` that survives here. This remake preserves
-every mechanic the readme actually describes.
-See `wiki/02-source-and-provenance.md`.
+See `docs/KNOWN_ISSUES.md` and `TODO.md`.
 
 ## Credits
 
-- Fan remake, wiki, and documentation: game-factory contributors.
-- Source research: the supplied `readme.doc` and
-  `old-games.nfo`, plus the auto-generated documentation set.
-- Original game: Bomb Blast / Software of Sweden (shareware
-  v0.5 beta, 1995–97). Not affiliated with this project.
-
-## Disclaimer / no affiliation
-
-This is an unofficial fan project created for documentation and
-educational purposes. It is not affiliated with, endorsed by,
-or connected to Software of Sweden or any successor rights
-holder. All code, art, and text in `game/` and `wiki/` are
-original works inspired by the documented mechanics of the
-original release; no original assets are redistributed.
+- Code, art and text in this repository: the project author, with AI assistance.
 
 ## License
 
-MIT — see `LICENSE`. The MIT license applies to the original
-remake code in this repository only; it does not cover or
-relicense any Bomb Blast material, none of which is
-redistributed.
+MIT, see [LICENSE](LICENSE). It covers this project's own code, art and text.

@@ -1,6 +1,5 @@
 'use strict';
-// Bomb Blast fan remake — sim core (GF_SIM.step, dt seconds).
-// Bomberman-style: grid arena, bombs/flames, bonuses, monster AI,
+// grid-bomber: grid arena, bombs/flames, bonuses, monster AI,
 // 5 worlds x (3 stages + boss), normal & 2-player battle modes.
 const SIM = (() => {
   const PH = () => DATA.physics;
@@ -164,7 +163,7 @@ const SIM = (() => {
   function applyBonus(s, p, name) {
     s.score += 100;
     if (name === 'Speed Up') p.speedMul = Math.min(1.8, p.speedMul + 0.15);
-    else if (name === 'Super Man') p.superman = true;
+    else if (name === 'Iron Skin') p.superman = true;
     else if (name === 'Shield') p.shield = true;
     else if (name === 'Ghost') { p.ghost = true; }
     else if (name === 'Bombs') p.maxBombs = Math.min(8, p.maxBombs + 1);

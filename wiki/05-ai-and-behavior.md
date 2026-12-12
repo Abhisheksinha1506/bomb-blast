@@ -1,12 +1,12 @@
 # AI & Behavior
 
-## Documented AI
+## AI
 
 The readme lists "Different monster movement (+ better AI)"
 as a v1.0 wishlist item — implying v0.5 monsters moved but
 with rudimentary AI. No behavior details survive.
 
-## Remake monster AI (invented)
+## monster AI (invented)
 
 - Each monster picks the nearest alive player as target.
 - Moves axis-separated toward the target at its type speed,
@@ -17,6 +17,3 @@ with rudimentary AI. No behavior details survive.
   half health.
 - Monsters do not avoid bombs or each other — consistent
   with "rudimentary AI" of the era.
-
-No pathfinding, states, or power-up logic — matching the
-documented v0.5 baseline rather than the v1.0 ambition.

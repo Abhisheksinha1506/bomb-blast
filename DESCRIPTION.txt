@@ -1,1 +1,1 @@
-Fan tribute to Bomb Blast (Software of Sweden Bomberman-style shareware v0.5 beta, 1995-97): bombs, flames, 8 bonuses, monsters, 5 worlds, boss stages, battle mode.
+Drop bombs, chain blasts, collect eight bonuses and clear five worlds of grid-based monster mazes.

@@ -1,4 +1,4 @@
-# Playtest Notes — Bomb Blast
+# Playtest Notes — Crate and Fuse
 
 ## Verified (headless)
 
@@ -30,6 +30,6 @@
 ## Feel observations
 
 - Corner spawn pockets mean up/left are walls at spawn —
-  move down/right first (authentic Bomberman layout).
+  move down/right first (authentic grid-bomber layout).
 - Bonus rarity (~28% per block) keeps builds meaningful
   without flooding.

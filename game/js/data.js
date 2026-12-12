@@ -1,16 +1,15 @@
 'use strict';
-// Bomb Blast fan remake — data from readme.doc (Software of Sweden, v0.5 beta 1995-97).
 const DATA = {
   // readme Bonuses section, verbatim meanings:
   bonuses: {
     'Speed Up':  { desc: 'Increase your speed.' },
-    'Super Man': { desc: 'Give you the strength to push blocks.' },
+    'Iron Skin': { desc: 'Give you the strength to push blocks.' },
     'Shield':    { desc: 'You survive one hit.' },
     'Ghost':     { desc: 'Walk through some blocks, cannot be killed; press fire to reappear.' },
     'Bombs':     { desc: 'Gives you one extra bomb.' },
     'Flames':    { desc: 'Gives you bombs with longer flames.' },
     'Time Bomb': { desc: 'Your bomb explodes when you release fire button.' },
-    'Life':      { desc: 'Extra life (fan-remake addition, mirrors typical Bomberman bonus).' },
+    'Life':      { desc: 'Extra life (fan game addition, mirrors typical grid-bomber bonus).' },
   },
   // readme: five worlds, 20 levels + one big boss each (we ship 3 stages + boss per world)
   worlds: [

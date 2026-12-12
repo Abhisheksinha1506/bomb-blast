@@ -1,5 +1,4 @@
 'use strict';
-// Bomb Blast fan remake — canvas renderer.
 const RENDER = (() => {
   const VW = 640, VH = 560;
   const HUD_H = 64;
@@ -121,9 +120,9 @@ const RENDER = (() => {
     ctx.fillStyle = '#0d1b0d'; ctx.fillRect(0, 0, vw, vh);
     ctx.textAlign = 'center';
     ctx.fillStyle = '#4caf50'; ctx.font = 'bold 44px monospace';
-    ctx.fillText('BOMB BLAST', vw / 2, vh / 2 - 80);
+    ctx.fillText('CRATE AND FUSE', vw / 2, vh / 2 - 80);
     ctx.fillStyle = '#aaa'; ctx.font = '16px monospace';
-    ctx.fillText('fan tribute — Software of Sweden shareware v0.5 beta (1995-97)', vw / 2, vh / 2 - 50);
+    ctx.fillText('Unofficial fan game', vw / 2, vh / 2 - 50);
     ctx.fillText('UP/DOWN select world · ENTER start · ESC quit to title', vw / 2, vh / 2 - 10);
     ctx.fillText('P1: ARROWS + SPACE/Z bomb · P2 (battle): WASD + E', vw / 2, vh / 2 + 14);
     DATA.worlds.forEach((w, i) => {

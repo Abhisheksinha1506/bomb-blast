@@ -1,5 +1,4 @@
 'use strict';
-// Bomb Blast fan remake — browser shell.
 (function () {
   const canvas = document.getElementById('game');
   const ctx = canvas.getContext('2d');
