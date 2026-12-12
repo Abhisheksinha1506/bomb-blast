@@ -122,7 +122,7 @@ const RENDER = (() => {
     ctx.fillStyle = '#4caf50'; ctx.font = 'bold 44px monospace';
     ctx.fillText('CRATE AND FUSE', vw / 2, vh / 2 - 80);
     ctx.fillStyle = '#aaa'; ctx.font = '16px monospace';
-    ctx.fillText('Unofficial fan game', vw / 2, vh / 2 - 50);
+    ctx.fillText('Light it. Run. Repeat.', vw / 2, vh / 2 - 50);
     ctx.fillText('UP/DOWN select world · ENTER start · ESC quit to title', vw / 2, vh / 2 - 10);
     ctx.fillText('P1: ARROWS + SPACE/Z bomb · P2 (battle): WASD + E', vw / 2, vh / 2 + 14);
     DATA.worlds.forEach((w, i) => {

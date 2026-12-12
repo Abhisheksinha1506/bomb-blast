@@ -4,6 +4,5 @@ browser-game
 maze
 retro
 shareware
-fan-game
 html5-canvas
 javascript
