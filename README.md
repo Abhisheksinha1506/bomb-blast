@@ -1,5 +1,7 @@
 # Bomb Blast
 
+![Concept art: A little bomber sprints from a cross-shaped blast tearing through crates as a brute stomps closer.](docs/concept-art.svg)
+
 A fan-made browser tribute to **Bomb Blast**, the
 Bomberman-style shareware game by **Software of Sweden**
 released as **v0.5 Beta** between 1995 and 1997. This project
